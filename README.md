@@ -26,6 +26,8 @@ The topics of each year and the notes that apply only to that year are in each y
 
 This repository is licensed under CC BY 4.0 ([LICENSE](LICENSE)). To cite it, use [CITATION.cff](CITATION.cff) (also available from "Cite this repository" on GitHub). For usage, see [README.ipynb](README.ipynb).
 
+A copy with the 18 topics combined into Parquet tables is on Hugging Face ([nishiohirokazu/yoronchizu-data](https://huggingface.co/datasets/nishiohirokazu/yoronchizu-data); loadable with `load_dataset` from `datasets`). This repository is the source of truth.
+
 ## Vote matrices with few gaps
 
 YoronChizu's vote matrices (participants × statements) are almost full even though they have many participants. Comparing conversations with 1,000+ participants, the median share of empty cells is 13.6% for YoronChizu (17 topics) and 90.7% for public Polis conversations (30 conversations). In public Polis, larger conversations get emptier (the median over all 297 conversations is 51.2%). YoronChizu has only the 7–20 statements chosen by the operators, and users do not add statements, so the columns do not grow with the participants; in every year about 80% of participants answered every statement of a topic.

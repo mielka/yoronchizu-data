@@ -26,6 +26,8 @@
 
 このリポジトリは CC BY 4.0 でライセンスされます（[LICENSE](LICENSE)）。引用するときは [CITATION.cff](CITATION.cff) の書き方を使ってください（GitHub の画面の「Cite this repository」からも取れます）。データの使い方は [README.ipynb](README.ipynb) を参考にしてください。
 
+18 テーマを 1 つの表にまとめた Parquet の写しを、Hugging Face にも置いています（[nishiohirokazu/yoronchizu-data](https://huggingface.co/datasets/nishiohirokazu/yoronchizu-data)。`datasets` の `load_dataset` で読めます）。正本はこのリポジトリです。
+
 ## 欠損の少ない投票行列
 
 世論地図の投票行列（参加者 × 設問）は、参加者が多いのにほとんど埋まっています。参加者 1,000 人以上の会話どうしで比べると、欠損率（票の無いマスの割合）の中央値は、世論地図（17 テーマ）が 13.6%、公開されている Polis（30 会話）が 90.7% です。公開 Polis では大きな会話ほど空いていきます（全 297 会話の中央値は 51.2%）。世論地図は、設問が運営の決めた 7〜20 文だけで、ユーザーが設問を足さない作りです。そのため参加者が増えても列が増えず、どの年も 8 割ほどの参加者が、テーマのすべての設問に答えています。
