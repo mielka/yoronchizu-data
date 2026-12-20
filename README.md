@@ -24,7 +24,7 @@ This repository holds the voting data of the three national elections for which 
 
 The topics of each year and the notes that apply only to that year are in each year's README (linked from the year in the table). "Vote rows" includes re-votes. "Voters summed over topics" adds up the voters of each topic and is not a count of people: participant ids are assigned per topic, and no column links a person across topics.
 
-This repository is licensed under CC BY 4.0 ([LICENSE](LICENSE)). For usage, see [README.ipynb](README.ipynb).
+This repository is licensed under CC BY 4.0 ([LICENSE](LICENSE)). To cite it, use [CITATION.cff](CITATION.cff) (also available from "Cite this repository" on GitHub). For usage, see [README.ipynb](README.ipynb).
 
 ## Vote matrices with few gaps
 

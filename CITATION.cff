@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "YoronChizu (Public Opinion Map) Open Data 2024-2026"
+type: dataset
+authors:
+  - name: "Mielka"
+    website: "https://japanchoice.jp"
+  - family-names: Nishio
+    given-names: Hirokazu
+repository-code: "https://github.com/mielka/yoronchizu-data"
+url: "https://japanchoice.jp/polis"
+license: CC-BY-4.0
+abstract: >-
+  Votes on YoronChizu (世論地図, Public Opinion Map), a feature of the Japanese
+  election information site JAPAN CHOICE run by the non-profit Mielka, built on
+  Polis. Users voted anonymously on statements taken from party manifestos for
+  three national elections (2024 and 2026 House of Representatives, 2025 House of
+  Councillors): 18 topics, 225 statements, 681,717 vote rows, with the groups
+  Polis computed at the time. All three years are in the current Polis export
+  format (polis-export/1). Statements were chosen by the operators and users did
+  not add statements, so the vote matrices are almost full.
+keywords:
+  - Polis
+  - YoronChizu
+  - JAPAN CHOICE
+  - elections
+  - Japan
+  - opinion groups
+  - open data
+references:
+  - type: data
+    title: "YoronChizu 2024 Open Data"
+    authors:
+      - name: "Mielka"
+    repository-code: "https://github.com/mielka/yoronchizu2024-data"
+    license: CC-BY-4.0
+  - type: data
+    title: "300 Polis Conversations: what 300 public Polis conversations tell us"
+    authors:
+      - family-names: Nishio
+        given-names: Hirokazu
+    doi: "10.5281/zenodo.25445519"
+    repository-code: "https://github.com/nishio/300-polis-conversations"
+    license: CC-BY-4.0

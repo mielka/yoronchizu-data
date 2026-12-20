@@ -1,0 +1,16 @@
+{
+  "upload_type": "dataset",
+  "title": "YoronChizu (Public Opinion Map) Open Data 2024-2026",
+  "creators": [
+    {"name": "Mielka"},
+    {"name": "Nishio, Hirokazu"}
+  ],
+  "description": "<p>Votes on YoronChizu (世論地図, Public Opinion Map), a feature of the Japanese election information site <a href=\"https://japanchoice.jp\">JAPAN CHOICE</a> run by the non-profit Mielka, built on <a href=\"https://github.com/compdemocracy/polis\">Polis</a>. Users voted anonymously on statements taken from party manifestos for three national elections (2024 and 2026 House of Representatives, 2025 House of Councillors): 18 topics, 225 statements, 681,717 vote rows, with the groups Polis computed at the time.</p><p>All three years are in the current Polis export format (polis-export/1): agree = 1, disagree = -1, 0 = neutral / skip. Statements were chosen by the operators and users did not add statements, so the vote matrices are almost full (median share of empty cells 13.6% for topics with 1,000+ participants, against 90.7% for public Polis conversations of that size).</p><p>Each topic folder has a README with a screenshot, numbers and the list of statements. See the README of the repository for notes on operator and party participants, votes after the results shown on the site, and statements reworded during voting.</p><p>世論地図は、NPO 法人 Mielka が運営する選挙情報サイト JAPAN CHOICE の機能です。3 回の国政選挙で公開した世論地図の投票データを、Polis の今の書き出しの形にそろえて収めています。</p>",
+  "license": "cc-by-4.0",
+  "keywords": ["Polis", "YoronChizu", "世論地図", "JAPAN CHOICE", "elections", "Japan", "opinion groups", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/mielka/yoronchizu2024-data", "relation": "isDerivedFrom", "resource_type": "dataset", "scheme": "url"},
+    {"identifier": "10.5281/zenodo.25445519", "relation": "references", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "https://japanchoice.jp/polis", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
