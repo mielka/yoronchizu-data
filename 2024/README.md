@@ -8,6 +8,10 @@
 - Voters summed over topics: 11,880
 - Votes cast (JST): 2024-10-15 16:12 – 2024-11-04 23:54
 
+![The 2024 screen for economic policy and rising prices: from left, the card for answering a statement, the opinion map, and a group's description](zid30-69rmeiumcr/screen.png)
+
+The screen for economic policy and rising prices (the last 2024 version of the site's source, run locally). The map shows the last results on the site (as of 2024-11-04), with four groups. In 2024 the third part of the screen differs from 2025 and 2026: each group has an AI description and its characteristic statements. The other topics' screens are in the README of each folder in the table below.
+
 This was the first YoronChizu. How it works and what we learned this year are in the README of the [2024 repository](https://github.com/mielka/yoronchizu2024-data).
 
 | Folder | Topic | Statements | Voters | In groups | Groups | Vote rows |

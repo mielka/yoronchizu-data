@@ -8,6 +8,10 @@
 - Voters summed over topics: 10,484
 - Votes cast (JST): 2026-01-30 16:31 – 2026-02-11 00:45
 
+![The 2026 screen for economy, public finance, taxation and employment: from left, the card for answering a statement, the opinion map, and a common opinion](zid76-7sfbub9can/screen.png)
+
+The screen for economy, public finance, taxation and employment (captured from the live site on 2026-12-20), with two groups. The other topics' screens are in the README of each folder in the table below. How to read the screen is in the [top README](../README.md).
+
 | Folder | Topic | Statements | Voters | In groups | Groups | Vote rows |
 |---|---|---:|---:|---:|---:|---:|
 | [`zid76-7sfbub9can/`](zid76-7sfbub9can/) | Economy, public finance, taxation and employment（経済・財政・税制・雇用） | 20 | 4,526 | 3,392 | 2 | 72,316 |
