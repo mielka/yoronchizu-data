@@ -6,6 +6,14 @@
 
 YoronChizu (Public Opinion Map) is a feature of [JAPAN CHOICE](https://japanchoice.jp), the election information site run by the Japanese non-profit Mielka. Users vote anonymously on issues taken from each party's manifesto, and the votes are drawn as a map of how opinions are distributed. The server side runs [Polis](https://github.com/compdemocracy/polis). For how it works and what we learned in 2024, see the README of the [2024 repository](https://github.com/mielka/yoronchizu2024-data); the source code is at [mielka/yoronchizu2024](https://github.com/mielka/yoronchizu2024).
 
+![The YoronChizu screen: from left, the card for answering a statement, the opinion map, and agreement by group](images/screen_2026.png)
+
+The 2026 screen (on a smartphone, captured 2026-12-20). From left:
+
+- The card for answering a statement: agree, neutral (どちらでもない), disagree, and "I don't know, skip this statement" (わからないのでこの設問はスキップ). In this repository's votes, agree = 1, disagree = -1, and the other two are 0
+- The opinion map: dots are Polis's base clusters (small bundles of nearby participants), and the shaded regions are Polis groups. Group names are AI summaries of each group's features. Party icons place each party's positions on the map. As you answer, your own icon moves on the map
+- Agreement by group: the share of each answer overall and in each group. Bars use the colors of the answer buttons (green = agree, gray = neutral, red = disagree). "Common opinions" (共通の意見) are not a simple majority: they are chosen by a score that multiplies the agree and disagree shares of each group, so a statement that one group strongly opposes is not chosen (from the site's explanation)
+
 This repository holds the voting data of the three national elections for which YoronChizu was open, all in the current Polis export format.
 
 | Year | Election (election day) | Topics | Statements | Vote rows | of which by election day | Voters summed over topics | Votes cast (JST) |
