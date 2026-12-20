@@ -50,7 +50,7 @@ The site's results used votes up to 2025-07-27. How the comparison is made is in
 | `zid52-3rdyhjcbxx/` Diversity and human rights | 2025-07-27 17:49 | 3,916 | 418 (of which Jan 2026: 222) | 3,704 | 3 / 8 | statement 7: 52.8% → 38.7% |
 | `zid53-2kkcytbbps/` Science, technology, IT and infrastructure | 2025-07-27 17:51 | 1,949 | 249 (of which Jan 2026: 133) | 2,408 | 2 / 9 | statement 3: 59.3% → 70.5% |
 
-- The later participants came either between 2025-07-27 and 09-19 or between 2026-01-25 and 01-31. Split by arrival period, they differ about twice as much as the arrival periods within the earlier participants (07-03 to 07-27 split into four) differ from one another (6.5–6.8 vs 2.5–4.0 points in per-statement difference)
+- The later participants came either between 2025-07-27 and 09-19 or between 2026-01-25 and 01-31. The latter voted on the 2025 topics, still shown on the site, between 2026-01-25, when the Polis server was restarted for the 2026 general election, and 2026-01-31 09:25, when the 2026 topics were published on the site (see "Voting period" above). Split by arrival period, they differ about twice as much as the arrival periods within the earlier participants (07-03 to 07-27 split into four) differ from one another (6.5–6.8 vs 2.5–4.0 points in per-statement difference)
 - It is not the same people changing their minds: only 125 vote rows are re-votes by earlier participants that changed the value
 - Including the later votes moves the results a little (up to 1.4 points in the per-statement agree rate of grouped participants)
 
