@@ -26,6 +26,12 @@ The topics of each year and the notes that apply only to that year are in each y
 
 This repository is licensed under CC BY 4.0 ([LICENSE](LICENSE)). To cite it, use [CITATION.cff](CITATION.cff) (also available from "Cite this repository" on GitHub). For usage, see [README.ipynb](README.ipynb).
 
+Example citation:
+
+> Mielka; Nishio, Hirokazu. *YoronChizu (Public Opinion Map) Open Data 2024-2026* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25446785
+
+The DOI above is for v1.0.0; https://doi.org/10.5281/zenodo.25446784 always resolves to the latest version.
+
 A copy with the 18 topics combined into Parquet tables is on Hugging Face ([nishiohirokazu/yoronchizu-data](https://huggingface.co/datasets/nishiohirokazu/yoronchizu-data); loadable with `load_dataset` from `datasets`). This repository is the source of truth.
 
 ## Vote matrices with few gaps

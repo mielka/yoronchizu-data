@@ -26,6 +26,12 @@
 
 このリポジトリは CC BY 4.0 でライセンスされます（[LICENSE](LICENSE)）。引用するときは [CITATION.cff](CITATION.cff) の書き方を使ってください（GitHub の画面の「Cite this repository」からも取れます）。データの使い方は [README.ipynb](README.ipynb) を参考にしてください。
 
+引用の例：
+
+> Mielka; Nishio, Hirokazu. *YoronChizu (Public Opinion Map) Open Data 2024-2026* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25446785
+
+上の DOI は v1.0.0 のものです。https://doi.org/10.5281/zenodo.25446784 は、いつも最新の版を指します。
+
 18 テーマを 1 つの表にまとめた Parquet の写しを、Hugging Face にも置いています（[nishiohirokazu/yoronchizu-data](https://huggingface.co/datasets/nishiohirokazu/yoronchizu-data)。`datasets` の `load_dataset` で読めます）。正本はこのリポジトリです。
 
 ## 欠損の少ない投票行列

@@ -8,6 +8,18 @@ authors:
   - family-names: Nishio
     given-names: Hirokazu
 repository-code: "https://github.com/mielka/yoronchizu-data"
+doi: 10.5281/zenodo.25446784
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25446784
+    description: All versions (resolves to the latest)
+  - type: doi
+    value: 10.5281/zenodo.25446785
+    description: v1.0.0
+  - type: url
+    value: "https://huggingface.co/datasets/nishiohirokazu/yoronchizu-data"
+    description: Parquet copy on Hugging Face
+date-released: "2026-12-20"
 url: "https://japanchoice.jp/polis"
 license: CC-BY-4.0
 abstract: >-
