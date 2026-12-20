@@ -20,12 +20,13 @@ This repository is licensed under CC BY 4.0 ([LICENSE](LICENSE)). For usage, see
 
 ## Vote matrices with few gaps
 
-YoronChizu's vote matrices (participants × statements) are almost full. The median share of empty cells per topic is 14.4%. In public Polis conversations (297 conversations) it is 51.2%, and 90.7% in the 30 conversations with 1,000+ participants. YoronChizu has only the 7–20 statements chosen by the operators, and users do not add statements, so in every year about 80% of participants answered every statement of a topic.
+YoronChizu's vote matrices (participants × statements) are almost full even though they have many participants. Comparing conversations with 1,000+ participants, the median share of empty cells is 13.6% for YoronChizu (17 topics) and 90.7% for public Polis conversations (30 conversations). In public Polis, larger conversations get emptier (the median over all 297 conversations is 51.2%). YoronChizu has only the 7–20 statements chosen by the operators, and users do not add statements, so the columns do not grow with the participants; in every year about 80% of participants answered every statement of a topic.
 
-![Histograms of the share of empty cells in the vote matrix, YoronChizu and public Polis](images/missingness_vs_polis300_en.png)
+![Overlaid histograms of the share of empty cells in the vote matrix, YoronChizu and public Polis, conversations with 1,000+ participants](images/missingness_vs_polis300_en.png)
 
 - How it is counted: rows = participants with 1+ votes, columns = statements with 1+ votes, latest vote per person × statement. 0 (neutral / skip) counts as an answer
 - Public Polis: 300 conversations from pol.is and Polis openData collected on 2026-11-19 (the missingness analysis in [300-polis-conversations](https://github.com/nishio/300-polis-conversations)). Statements rejected by the organizers are left out, since they stop being shown to participants
+- The only YoronChizu topic below 1,000 participants is digital democracy (2024, 290 participants, 20.1% empty). The median over all 18 topics is 14.4%
 
 ## Files
 
