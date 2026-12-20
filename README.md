@@ -18,6 +18,15 @@ The topics of each year and the notes that apply only to that year are in each y
 
 This repository is licensed under CC BY 4.0 ([LICENSE](LICENSE)). For usage, see [README.ipynb](README.ipynb).
 
+## Vote matrices with few gaps
+
+YoronChizu's vote matrices (participants × statements) are almost full. The median share of empty cells per topic is 14.4%. In public Polis conversations (297 conversations) it is 51.2%, and 90.7% in the 30 conversations with 1,000+ participants. YoronChizu has only the 7–20 statements chosen by the operators, and users do not add statements, so in every year about 80% of participants answered every statement of a topic.
+
+![Histograms of the share of empty cells in the vote matrix, YoronChizu and public Polis](images/missingness_vs_polis300_en.png)
+
+- How it is counted: rows = participants with 1+ votes, columns = statements with 1+ votes, latest vote per person × statement. 0 (neutral / skip) counts as an answer
+- Public Polis: 300 conversations from pol.is and Polis openData collected on 2026-11-19 (the missingness analysis in [300-polis-conversations](https://github.com/nishio/300-polis-conversations)). Statements rejected by the organizers are left out, since they stop being shown to participants
+
 ## Files
 
 ```
@@ -32,6 +41,7 @@ operator-participants.csv    participants entered by the operators and for party
     comment-groups.csv
     format.json
 2025/statement-edits.csv     statements whose wording was changed during voting (7 statements in 2025)
+images/                      figures in the README
 ```
 
 ### Files of one topic
