@@ -1,4 +1,4 @@
-# YoronChizu (Public Opinion Map) Open Data: 2024, 2025, 2026
+# YoronChizu (Public Opinion Map) Open Data 2024-2026
 
 [日本語](README_ja.md)
 
@@ -95,6 +95,7 @@ The groups are the ones Polis computed at the time for the site. They were not r
 | `vote_rows`, `vote_rows_by_election_day` | Vote rows, and those up to the end of election day (JST) |
 | `first_vote_jst`, `last_vote_jst` | Times of the first and last vote (JST) |
 | `groups_source`, `groups_last_vote_jst` | Where the groups come from (`site-math-2024-11-21`: results shown on the site in 2024; `polis-db-final`: last results in the database), and for 2024 the last vote included in that computation |
+| `site_results_last_vote_jst`, `vote_rows_by_site_results` | Time of the last vote included in the results shown on the site, and the vote rows up to that time (see "Votes after the results shown on the site") |
 | `report_id` | Polis report id (2025 and 2026 only) |
 
 ## Notes for analysis
@@ -112,14 +113,48 @@ Some participants are not ordinary users. We recommend excluding them; their ids
 
 - `operator`: participant 0. When a statement is added, Polis automatically casts one 0 vote
 - `party`: to build the initial screen (map and groups) before ordinary users started voting, the operators entered each party's positions as a participant. In all three years these votes come before the first ordinary user's vote. The party icons on the site's map were placed from party positions held on the site side, not from these votes. `party` is the icon name on the site. Parties with identical positions sometimes share one icon (e.g. `jimin_koumei`); where they were entered separately, one participant carries several names (separated by `|`)
-- **In 2025 the party votes are attached to the wrong statements.** In the order they were entered they match the party positions, but not in statement-id order. Do not use the 2025 party participants as party positions. The site's party icons did not use these votes and were shown correctly
+- **In 2025 the party votes do not correctly reflect the parties' positions, because we forgot to turn off Polis's shuffling of the statement order.** This made the early visualization, when there were few votes, slightly random. The party icons on the site did not use the values of these votes, so they were shown correctly. These votes are only 0.19% of the final data, so we think their effect on the final visualization is very small
 - `test`: participants with ids before the parties, such as ones who gave the same value to every statement; apparently tests before launch
 - `before-release`: in 2026, participants whose first vote was before the topics were published on the site at 2026-01-31 09:25 JST (excluding the other roles)
 - This list was found from vote patterns and times. Other participants sometimes match a party's pattern, but they cannot be told apart from coincidence and are not listed
 
 ### Voting period of 2025
 
-The 2025 topics opened on 2025-07-03 and stayed open after election day. Polis was stopped from 2025-09-20 to 2026-01-24, so there are no votes then. Between 2026-01-25, when Polis was restarted for the January 2026 general election, and 2026-01-31 09:25, when the site's YoronChizu page was switched to the 2026 topics, the 2025 topics received votes too (21,102 rows). The 2025 results shown on the site were computed from votes up to 2025-07-27. To restrict the period, filter on `timestamp` in `votes.csv`.
+The 2025 topics opened on 2025-07-03 and stayed open after election day. Polis was stopped from 2025-09-20 to 2026-01-24, so there are no votes then. Between 2026-01-25, when Polis was restarted for the January 2026 general election, and 2026-01-31 09:25, when the site's YoronChizu page was switched to the 2026 topics, the 2025 topics received votes too (21,102 rows). People who came in that window visited the site ahead of the 2026 general election and answered the statements written for the 2025 upper house election.
+
+### Votes after the results shown on the site
+
+This repository includes every vote, including those that were not part of the results shown on the site. The site's results used votes up to `site_results_last_vote_jst` in `conversations.csv` (2024-11-03 to 04 for 2024, 2025-07-27 for 2025, the morning of 2026-02-10 for 2026). Participants who came after that point sometimes vote differently from those before. The difference is clearest in 2025.
+
+| Topic | Site results as of (JST) | Participants before | Participants who came later | Vote rows after | Statements whose agree rate differs beyond chance | Largest change in agree rate (before → after) |
+|---|---|---:|---:|---:|---:|---|
+| `2024/zid26-32ffrfvrrf/` Political funding reform | 2024-11-04 10:12 | 1,228 | 1 | 8 | — | — |
+| `2024/zid28-35r8w9kkfp/` Taxation | 2024-11-04 22:05 | 1,345 | 0 | 0 | — | — |
+| `2024/zid29-42pditmrma/` Social security (pensions, healthcare) | 2024-11-04 15:01 | 1,930 | 0 | 0 | — | — |
+| `2024/zid30-69rmeiumcr/` Economic policy and rising prices | 2024-11-04 21:14 | 4,392 | 1 | 7 | — | — |
+| `2024/zid31-3dzkftnmrm/` Energy policy | 2024-11-04 22:06 | 1,060 | 0 | 0 | — | — |
+| `2024/zid34-77anwcwh4b/` Constitution | 2024-11-04 11:52 | 1,573 | 0 | 0 | — | — |
+| `2024/zid38-3zwj5fwytm/` Digital democracy | 2024-11-03 13:54 | 286 | 3 | 29 | — | — |
+| `2025/zid46-5kucama9vy/` Environment and energy | 2025-07-27 17:50 | 2,009 | 221 (of which Jan 2026: 117) | 1,700 | 2 / 7 | statement 3: 53.3% → 66.2% |
+| `2025/zid48-6awww43xxn/` Economy, taxation and employment | 2025-07-27 17:57 | 11,984 | 841 (of which Jan 2026: 482) | 14,719 | 5 / 18 | statement 2: 62.0% → 46.1% |
+| `2025/zid49-7cdcyjmsyh/` Foreign affairs and security | 2025-07-27 20:06 | 4,119 | 475 (of which Jan 2026: 261) | 9,794 | 2 / 20 | statement 12: 24.3% → 37.4% |
+| `2025/zid50-6dfbivv4hm/` Local government and regional policy | 2025-07-27 17:48 | 1,988 | 203 (of which Jan 2026: 111) | 2,175 | 2 / 10 | statement 8: 78.6% → 67.0% |
+| `2025/zid51-99y92pjk4z/` Education, child-rearing and social security | 2025-07-27 17:50 | 4,366 | 337 (of which Jan 2026: 179) | 4,342 | 3 / 13 | statement 5: 21.7% → 35.5% |
+| `2025/zid52-3rdyhjcbxx/` Diversity and human rights | 2025-07-27 17:49 | 3,916 | 418 (of which Jan 2026: 222) | 3,704 | 3 / 8 | statement 7: 52.8% → 38.7% |
+| `2025/zid53-2kkcytbbps/` Science, technology, IT and infrastructure | 2025-07-27 17:51 | 1,949 | 249 (of which Jan 2026: 133) | 2,408 | 2 / 9 | statement 3: 59.3% → 70.5% |
+| `2026/zid76-7sfbub9can/` Economy, public finance, taxation and employment | 2026-02-10 09:22 | 4,476 | 26 | 581 | — | — |
+| `2026/zid77-3x3ancmrtc/` Foreign affairs and security | 2026-02-10 09:16 | 2,102 | 15 | 312 | — | — |
+| `2026/zid78-98xdmajxvb/` Education, child-rearing and social security | 2026-02-10 07:15 | 1,952 | 11 | 81 | — | — |
+| `2026/zid79-3t4j7mpbm8/` Diversity and human rights | 2026-02-10 09:23 | 1,790 | 21 | 181 | — | — |
+
+- Participant counts are summed over topics. Participant ids are per topic, so one person who answered two topics counts twice; the data has no id linking the same person across topics
+- "Before" means participants whose first vote was at or before the site results' time, counted with their latest vote up to that time. "Came later" means participants whose first vote was after it. Operator and party participants are excluded
+- "Differs beyond chance" means |z| ≥ 3 in a two-proportion test of the agree rates. Agree rate = agree / (agree + disagree + 0)
+- Topics with fewer than 30 later participants are not compared
+- In 2025, the later participants came either between 2025-07-27 and 09-19 or between 2026-01-25 and 01-31. Split by arrival period, they differ about twice as much as the arrival periods within the earlier participants (07-03 to 07-27 split into four) differ from one another (6.5–6.8 vs 2.5–4.0 points in per-statement difference)
+- It is not the same people changing their minds: in 2025 only 125 vote rows are re-votes by earlier participants that changed the value
+- Why they differ (different people, or opinions shifting over half a year) cannot be told from this data
+- To reproduce the results shown on the site, or to use the data as "YoronChizu at the election", filter `votes.csv` on `timestamp` up to `site_results_last_vote_jst` (or election day). Including the later votes moves the 2025 results a little (up to 1.4 points in the per-statement agree rate of grouped participants)
 
 ### 2025 votes on 2024 topics
 
