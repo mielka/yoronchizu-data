@@ -39,6 +39,6 @@ references:
     authors:
       - family-names: Nishio
         given-names: Hirokazu
-    doi: "10.5281/zenodo.25445519"
+    doi: "10.5281/zenodo.25445518"
     repository-code: "https://github.com/nishio/300-polis-conversations"
     license: CC-BY-4.0

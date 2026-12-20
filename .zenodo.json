@@ -10,7 +10,7 @@
   "keywords": ["Polis", "YoronChizu", "世論地図", "JAPAN CHOICE", "elections", "Japan", "opinion groups", "open data"],
   "related_identifiers": [
     {"identifier": "https://github.com/mielka/yoronchizu2024-data", "relation": "isDerivedFrom", "resource_type": "dataset", "scheme": "url"},
-    {"identifier": "10.5281/zenodo.25445519", "relation": "references", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25445518", "relation": "references", "resource_type": "dataset", "scheme": "doi"},
     {"identifier": "https://japanchoice.jp/polis", "relation": "isSupplementTo", "scheme": "url"}
   ]
 }
