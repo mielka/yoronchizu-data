@@ -43,6 +43,8 @@ conversations.csv            18 テーマの一覧
 operator-participants.csv    運営と政党の立場の参加者（分析では除くことをおすすめします）
 <年>/README.md、README_ja.md その年の説明（テーマの一覧、その年だけの注意）
 <年>/zid<番号>-<会話 ID>/    1 テーマ（Polis の 1 会話）
+    README.md、README_ja.md  そのテーマの説明（画面、数、設問の一覧）
+    screen.png               そのテーマの画面
     summary.csv
     comments.csv
     votes.csv

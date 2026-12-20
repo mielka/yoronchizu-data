@@ -43,6 +43,8 @@ conversations.csv            the 18 topics
 operator-participants.csv    participants entered by the operators and for party positions (we recommend excluding them)
 <year>/README.md, README_ja.md    notes on that year (topics, notes that apply only to that year)
 <year>/zid<n>-<conversation id>/   one topic (one Polis conversation)
+    README.md, README_ja.md   notes on the topic (screen, numbers, list of statements)
+    screen.png                the topic's screen
     summary.csv
     comments.csv
     votes.csv
