@@ -10,7 +10,7 @@
 
 ![The 2025 screen: from left, the card for answering a statement, the opinion map, and agreement by group](../images/screen_2025.png)
 
-The 2025 screen (economy, taxation and employment; on a smartphone). The site now shows the 2026 topics, so this was captured on 2026-12-20 from the page the Internet Archive saved on 2026-01-17 (https://web.archive.org/web/20260117064745/https://japanchoice.jp/polis/keizai_zeisei_koyou ). The map shows the last results on the site (as of 2025-07-27, 12,005 participants), with three groups. How to read the screen is in the [top README](../README.md).
+The 2025 screen (economy, taxation and employment; on a smartphone). The site now shows the 2026 topics, so we ran the last 2025 version of the site's source (2025-07-28) locally and captured it on 2026-12-20. The map shows the last results on the site (as of 2025-07-27, 12,005 participants), with three groups. How to read the screen is in the [top README](../README.md).
 
 | Folder | Topic | Statements | Voters | In groups | Groups | Vote rows |
 |---|---|---:|---:|---:|---:|---:|
